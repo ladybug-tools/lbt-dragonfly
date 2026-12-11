@@ -1,4 +1,4 @@
-dragonfly-energy==1.48.19
+dragonfly-energy==1.48.20
 dragonfly-radiance==0.4.266
 dragonfly-openstudio==0.2.5
 dragonfly-doe2==0.13.0
